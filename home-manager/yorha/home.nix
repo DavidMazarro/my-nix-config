@@ -170,11 +170,12 @@
   in
     [
       age
+      unstable.claude-code
       exiftool
       firefox
       gthumb
       mpv
-      neofetch
+      hyfetch
       ntfs3g
       qdirstat
       racket

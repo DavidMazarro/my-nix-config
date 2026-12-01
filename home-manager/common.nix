@@ -69,6 +69,7 @@
       unar
       yazi
       zellij
+      zip
     ];
   in
     [
